@@ -1,0 +1,9 @@
+- `[x]` Create `tag_db_manager.py` skeleton and arg parsing.
+- `[x]` Implement `is_tag_db()` to identify valid databases.
+- `[x]` Implement `load_db()` supporting text/binary sync check and timestamp comparisons.
+- `[x]` Implement `save_db()` with `--text` formatting options.
+- `[x]` Implement `list` command to scan and identify valid files.
+- `[x]` Implement `merge` command with duplicate handling.
+- `[x]` Implement `split` command for chunk splitting.
+- `[x]` Implement `delete`, `copy`, and `export` utilities.
+- `[x]` Verify functionality with a dummy file and `tag_db.yaml.pkl`.
